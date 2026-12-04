@@ -87,5 +87,7 @@ The thesis reports lower errors (test MAE ≈ 675). This independent re-implemen
 ## Author
 
 **Ali Khalid Abdulwahid Alsadi**
+
 MSc in Computer Science (Artificial Intelligence)
+
 ali.khalid.alsadi@gmail.com
